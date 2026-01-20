@@ -79,7 +79,7 @@ const Body = () => {
             Top Text
             <input
               type="text"
-              placeholder="One does not simply"
+              placeholder="First Part"
               name="topText"
               onChange={handleText}
               value={meme.topText}
@@ -90,7 +90,7 @@ const Body = () => {
             Bottom Text
             <input
               type="text"
-              placeholder="Walk into Mordor"
+              placeholder="Last Part"
               name="bottomText"
               onChange={handleText}
               value={meme.bottomText}
